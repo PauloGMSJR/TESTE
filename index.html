@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contratos Online – Geração de Contrato</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <h1>Contratos Online – Geração de Contrato</h1>
+      <p class="subtitulo">Selecione o tipo de contrato, preencha os dados e personalize as cláusulas.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="layout">
+      <div class="coluna formulario">
+        <article class="bloco">
+          <h2>Tipo de contrato</h2>
+          <label for="tipoContrato">Selecione o tipo de contrato:</label>
+          <select id="tipoContrato">
+            <option>Locação residencial</option>
+            <option>Prestação de serviços</option>
+            <option>Compra e venda</option>
+            <option>Parceria/colaboração</option>
+          </select>
+        </article>
+
+        <article class="bloco">
+          <h2>Dados das partes</h2>
+          <div class="grid-dois">
+            <label>Nome da Parte 1
+              <input type="text" id="parte1Nome" placeholder="Nome completo" />
+            </label>
+            <label>CPF/CNPJ da Parte 1
+              <input type="text" id="parte1Documento" placeholder="000.000.000-00" />
+            </label>
+            <label>Nome da Parte 2
+              <input type="text" id="parte2Nome" placeholder="Nome completo" />
+            </label>
+            <label>CPF/CNPJ da Parte 2
+              <input type="text" id="parte2Documento" placeholder="00.000.000/0000-00" />
+            </label>
+          </div>
+        </article>
+
+        <article class="bloco">
+          <h2>Cláusulas do contrato</h2>
+          <ul class="lista-clauses" id="listaClausulas">
+            <!-- Conteúdo gerado via JS -->
+          </ul>
+        </article>
+      </div>
+
+      <div class="coluna previa">
+        <article class="bloco">
+          <div class="cabecalho-previa">
+            <div>
+              <p class="badge">Prévia do contrato</p>
+              <h2 id="tituloPrevio">CONTRATO DE LOCAÇÃO RESIDENCIAL</h2>
+            </div>
+            <span class="etiqueta" id="etiquetaContrato">Rascunho</span>
+          </div>
+          <div class="texto-previa" id="textoPrevio" aria-live="polite"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <button class="botao-principal" id="exportarBotao">Exportar contrato (PDF/DOCX)</button>
+    </div>
+  </footer>
+
+  <div class="tooltip" id="tooltip"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
